@@ -1,0 +1,33 @@
+{
+ "mc_null": [
+  {
+   "n": 63,
+   "mc_sd": 0.12737,
+   "analytic_sd": 0.127,
+   "rho_crit_MC95": 0.21406,
+   "rho_crit_analytic": 0.24892
+  },
+  {
+   "n": 500,
+   "mc_sd": 0.04518,
+   "analytic_sd": 0.04477,
+   "rho_crit_MC95": 0.07548,
+   "rho_crit_analytic": 0.08774
+  },
+  {
+   "n": 2339,
+   "mc_sd": 0.02084,
+   "analytic_sd": 0.02068,
+   "rho_crit_MC95": 0.03364,
+   "rho_crit_analytic": 0.04054
+  },
+  {
+   "n": 12729,
+   "mc_sd": 0.00879,
+   "analytic_sd": 0.00886,
+   "rho_crit_MC95": 0.01442,
+   "rho_crit_analytic": 0.01737
+  }
+ ],
+ "mc_max_dev": 0.009157918248827354
+}
