@@ -1,0 +1,440 @@
+{
+ "n_assays_selected": 25,
+ "rows": [
+  {
+   "assay": "RAF1_HUMAN_Zinkus-Boltz_2019",
+   "n": 297,
+   "blosum_spearman": 0.2802,
+   "analytic_z": 4.82,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.6551,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.013,
+    "fpr": 0.054,
+    "ppv": 0.2,
+    "nrr": 5.0,
+    "prevalence": 0.505,
+    "flagged": 10
+   },
+   "official_site_independent": 0.405
+  },
+  {
+   "assay": "OTU7A_HUMAN_Tsuboyama_2023_2L2D",
+   "n": 635,
+   "blosum_spearman": 0.12,
+   "analytic_z": 3.02,
+   "mc_perm_p": 0.005,
+   "auc_harmful": 0.5996,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.015,
+    "fpr": 0.051,
+    "ppv": 0.12,
+    "nrr": 8.3,
+    "prevalence": 0.315,
+    "flagged": 25
+   },
+   "official_site_independent": 0.116
+  },
+  {
+   "assay": "UBE4B_MOUSE_Starita_2013",
+   "n": 899,
+   "blosum_spearman": 0.2018,
+   "analytic_z": 6.05,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.6338,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.0,
+    "fpr": 0.05,
+    "ppv": 0.0,
+    "nrr": null,
+    "prevalence": 0.161,
+    "flagged": 38
+   },
+   "official_site_independent": 0.412
+  },
+  {
+   "assay": "SBI_STAAM_Tsuboyama_2023_2JVG",
+   "n": 1025,
+   "blosum_spearman": 0.1089,
+   "analytic_z": 3.49,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.5539,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.012,
+    "fpr": 0.051,
+    "ppv": 0.188,
+    "nrr": 5.3,
+    "prevalence": 0.502,
+    "flagged": 32
+   },
+   "official_site_independent": 0.232
+  },
+  {
+   "assay": "CCDB_ECOLI_Adkar_2012",
+   "n": 1176,
+   "blosum_spearman": 0.059,
+   "analytic_z": 2.02,
+   "mc_perm_p": 0.0224,
+   "auc_harmful": 0.5282,
+   "ppv@fpr5": {
+    "threshold": 1.0,
+    "tpr": 0.058,
+    "fpr": 0.051,
+    "ppv": 0.531,
+    "nrr": 1.9,
+    "prevalence": 0.499,
+    "flagged": 64
+   },
+   "official_site_independent": 0.357
+  },
+  {
+   "assay": "RCD1_ARATH_Tsuboyama_2023_5OAO",
+   "n": 988,
+   "blosum_spearman": 0.0369,
+   "analytic_z": 1.16,
+   "mc_perm_p": 0.1222,
+   "auc_harmful": 0.5688,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.015,
+    "fpr": 0.051,
+    "ppv": 0.167,
+    "nrr": 6.0,
+    "prevalence": 0.399,
+    "flagged": 36
+   },
+   "official_site_independent": 0.304
+  },
+  {
+   "assay": "NUSG_MYCTU_Tsuboyama_2023_2MI6",
+   "n": 1019,
+   "blosum_spearman": 0.1735,
+   "analytic_z": 5.53,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.5491,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.012,
+    "fpr": 0.052,
+    "ppv": 0.241,
+    "nrr": 4.1,
+    "prevalence": 0.582,
+    "flagged": 29
+   },
+   "official_site_independent": 0.405
+  },
+  {
+   "assay": "P84126_THETH_Chan_2017",
+   "n": 1519,
+   "blosum_spearman": 0.3737,
+   "analytic_z": 14.56,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.6886,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.004,
+    "fpr": 0.051,
+    "ppv": 0.079,
+    "nrr": 12.7,
+    "prevalence": 0.551,
+    "flagged": 38
+   },
+   "official_site_independent": 0.508
+  },
+  {
+   "assay": "TAT_HV1BR_Fernandes_2016",
+   "n": 1577,
+   "blosum_spearman": 0.1796,
+   "analytic_z": 7.13,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.5933,
+   "ppv@fpr5": {
+    "threshold": 1.0,
+    "tpr": 0.028,
+    "fpr": 0.05,
+    "ppv": 0.206,
+    "nrr": 4.9,
+    "prevalence": 0.317,
+    "flagged": 68
+   },
+   "official_site_independent": 0.293
+  },
+  {
+   "assay": "SUMO1_HUMAN_Weile_2017",
+   "n": 1700,
+   "blosum_spearman": 0.2505,
+   "analytic_z": 10.32,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.6392,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.008,
+    "fpr": 0.05,
+    "ppv": 0.086,
+    "nrr": 11.6,
+    "prevalence": 0.382,
+    "flagged": 58
+   },
+   "official_site_independent": 0.369
+  },
+  {
+   "assay": "YAIA_ECOLI_Tsuboyama_2023_2KVT",
+   "n": 928,
+   "blosum_spearman": 0.0798,
+   "analytic_z": 2.43,
+   "mc_perm_p": 0.0249,
+   "auc_harmful": 0.5312,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.005,
+    "fpr": 0.05,
+    "ppv": 0.027,
+    "nrr": 37.0,
+    "prevalence": 0.227,
+    "flagged": 37
+   },
+   "official_site_independent": 0.291
+  },
+  {
+   "assay": "BBC1_YEAST_Tsuboyama_2023_1TG0",
+   "n": 1084,
+   "blosum_spearman": 0.0727,
+   "analytic_z": 2.39,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.5486,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.027,
+    "fpr": 0.051,
+    "ppv": 0.217,
+    "nrr": 4.6,
+    "prevalence": 0.348,
+    "flagged": 46
+   },
+   "official_site_independent": 0.216
+  },
+  {
+   "assay": "RCRO_LAMBD_Tsuboyama_2023_1ORC",
+   "n": 1195,
+   "blosum_spearman": 0.2752,
+   "analytic_z": 9.51,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.6477,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.016,
+    "fpr": 0.051,
+    "ppv": 0.128,
+    "nrr": 7.8,
+    "prevalence": 0.323,
+    "flagged": 47
+   },
+   "official_site_independent": 0.293
+  },
+  {
+   "assay": "CAR11_HUMAN_Meitlis_2020_lof",
+   "n": 2395,
+   "blosum_spearman": 0.1242,
+   "analytic_z": 6.08,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.5588,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.027,
+    "fpr": 0.05,
+    "ppv": 0.378,
+    "nrr": 2.6,
+    "prevalence": 0.532,
+    "flagged": 90
+   },
+   "official_site_independent": 0.421
+  },
+  {
+   "assay": "NUD15_HUMAN_Suiter_2020",
+   "n": 2844,
+   "blosum_spearman": 0.229,
+   "analytic_z": 12.21,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.6156,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.015,
+    "fpr": 0.05,
+    "ppv": 0.127,
+    "nrr": 7.9,
+    "prevalence": 0.331,
+    "flagged": 110
+   },
+   "official_site_independent": 0.271
+  },
+  {
+   "assay": "SPTN1_CHICK_Tsuboyama_2023_1TUD",
+   "n": 1051,
+   "blosum_spearman": 0.2283,
+   "analytic_z": 7.4,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.6482,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.004,
+    "fpr": 0.05,
+    "ppv": 0.024,
+    "nrr": 41.0,
+    "prevalence": 0.239,
+    "flagged": 41
+   },
+   "official_site_independent": 0.572
+  },
+  {
+   "assay": "SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM",
+   "n": 3637,
+   "blosum_spearman": 0.1037,
+   "analytic_z": 6.25,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.5626,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.03,
+    "fpr": 0.05,
+    "ppv": 0.358,
+    "nrr": 2.8,
+    "prevalence": 0.481,
+    "flagged": 148
+   },
+   "official_site_independent": 0.435
+  },
+  {
+   "assay": "ANCSZ_Hobbs_2022",
+   "n": 4670,
+   "blosum_spearman": 0.2273,
+   "analytic_z": 15.53,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.6138,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.027,
+    "fpr": 0.05,
+    "ppv": 0.354,
+    "nrr": 2.8,
+    "prevalence": 0.5,
+    "flagged": 181
+   },
+   "official_site_independent": 0.562
+  },
+  {
+   "assay": "PAI1_HUMAN_Huttinger_2021",
+   "n": 5345,
+   "blosum_spearman": 0.1832,
+   "analytic_z": 13.39,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.5928,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.023,
+    "fpr": 0.05,
+    "ppv": 0.335,
+    "nrr": 3.0,
+    "prevalence": 0.521,
+    "flagged": 194
+   },
+   "official_site_independent": 0.403
+  },
+  {
+   "assay": "CP2C9_HUMAN_Amorosi_2021_abundance",
+   "n": 6370,
+   "blosum_spearman": 0.333,
+   "analytic_z": 26.58,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.6647,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.008,
+    "fpr": 0.05,
+    "ppv": 0.14,
+    "nrr": 7.2,
+    "prevalence": 0.5,
+    "flagged": 186
+   },
+   "official_site_independent": 0.505
+  },
+  {
+   "assay": "PTEN_HUMAN_Mighell_2018",
+   "n": 7260,
+   "blosum_spearman": 0.1824,
+   "analytic_z": 15.54,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.6288,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.024,
+    "fpr": 0.05,
+    "ppv": 0.143,
+    "nrr": 7.0,
+    "prevalence": 0.259,
+    "flagged": 314
+   },
+   "official_site_independent": 0.48
+  },
+  {
+   "assay": "CAS9_STRP1_Spencer_2017_positive",
+   "n": 8117,
+   "blosum_spearman": 0.1123,
+   "analytic_z": 10.12,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.5535,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.043,
+    "fpr": 0.05,
+    "ppv": 0.464,
+    "nrr": 2.2,
+    "prevalence": 0.5,
+    "flagged": 379
+   },
+   "official_site_independent": 0.159
+  },
+  {
+   "assay": "PPARG_HUMAN_Majithia_2016",
+   "n": 9576,
+   "blosum_spearman": 0.0784,
+   "analytic_z": 7.67,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.5989,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.026,
+    "fpr": 0.05,
+    "ppv": 0.126,
+    "nrr": 8.0,
+    "prevalence": 0.215,
+    "flagged": 430
+   },
+   "official_site_independent": 0.353
+  },
+  {
+   "assay": "RDRP_I33A0_Li_2023",
+   "n": 12003,
+   "blosum_spearman": 0.292,
+   "analytic_z": 31.99,
+   "mc_perm_p": 0.0025,
+   "auc_harmful": 0.6765,
+   "ppv@fpr5": {
+    "threshold": 2.0,
+    "tpr": 0.006,
+    "fpr": 0.05,
+    "ppv": 0.255,
+    "nrr": 3.9,
+    "prevalence": 0.732,
+    "flagged": 216
+   },
+   "official_site_independent": 0.313
+  }
+ ],
+ "predictor": "BLOSUM62 substitution score (NCBI matrix)",
+ "evidence_tier": "numerically_reproduced（本预测器全部数字自原始 assay 重算）",
+ "note": "MC 置换 p 仅在 n<=20000 的 assay 上做；大 assay 用已验证的解析零"
+}
