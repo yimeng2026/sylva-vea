@@ -1,0 +1,413 @@
+{
+ "n_assays": 10,
+ "n_pairs": 50,
+ "diff_stats": {
+  "mean": 0.000236,
+  "median": 0.000255,
+  "max": 0.00047,
+  "frac_lt_1e-3": 1
+ },
+ "rows": [
+  {
+   "assay": "KCNH2_HUMAN_Kozek_2020",
+   "n": 200,
+   "model": "Site_Independent",
+   "ours": 0.44941,
+   "official": 0.449,
+   "abs_diff": 0.00041
+  },
+  {
+   "assay": "KCNH2_HUMAN_Kozek_2020",
+   "n": 200,
+   "model": "GEMME",
+   "ours": 0.46013,
+   "official": 0.46,
+   "abs_diff": 0.00013
+  },
+  {
+   "assay": "KCNH2_HUMAN_Kozek_2020",
+   "n": 200,
+   "model": "EVE_single",
+   "ours": 0.21071,
+   "official": 0.211,
+   "abs_diff": 0.00029
+  },
+  {
+   "assay": "KCNH2_HUMAN_Kozek_2020",
+   "n": 200,
+   "model": "ESM2_650M",
+   "ours": 0.27963,
+   "official": 0.28,
+   "abs_diff": 0.00037
+  },
+  {
+   "assay": "KCNH2_HUMAN_Kozek_2020",
+   "n": 200,
+   "model": "TranceptEVE_L",
+   "ours": 0.50876,
+   "official": 0.509,
+   "abs_diff": 0.00024
+  },
+  {
+   "assay": "PIN1_HUMAN_Tsuboyama_2023_1I6C",
+   "n": 802,
+   "model": "Site_Independent",
+   "ours": 0.22154,
+   "official": 0.222,
+   "abs_diff": 0.00046
+  },
+  {
+   "assay": "PIN1_HUMAN_Tsuboyama_2023_1I6C",
+   "n": 802,
+   "model": "GEMME",
+   "ours": 0.68943,
+   "official": 0.689,
+   "abs_diff": 0.00043
+  },
+  {
+   "assay": "PIN1_HUMAN_Tsuboyama_2023_1I6C",
+   "n": 802,
+   "model": "EVE_single",
+   "ours": 0.63107,
+   "official": 0.631,
+   "abs_diff": 7e-05
+  },
+  {
+   "assay": "PIN1_HUMAN_Tsuboyama_2023_1I6C",
+   "n": 802,
+   "model": "ESM2_650M",
+   "ours": 0.66986,
+   "official": 0.67,
+   "abs_diff": 0.00014
+  },
+  {
+   "assay": "PIN1_HUMAN_Tsuboyama_2023_1I6C",
+   "n": 802,
+   "model": "TranceptEVE_L",
+   "ours": 0.73032,
+   "official": 0.73,
+   "abs_diff": 0.00032
+  },
+  {
+   "assay": "RS15_GEOSE_Tsuboyama_2023_1A32",
+   "n": 1195,
+   "model": "Site_Independent",
+   "ours": 0.39339,
+   "official": 0.393,
+   "abs_diff": 0.00039
+  },
+  {
+   "assay": "RS15_GEOSE_Tsuboyama_2023_1A32",
+   "n": 1195,
+   "model": "GEMME",
+   "ours": 0.37462,
+   "official": 0.375,
+   "abs_diff": 0.00038
+  },
+  {
+   "assay": "RS15_GEOSE_Tsuboyama_2023_1A32",
+   "n": 1195,
+   "model": "EVE_single",
+   "ours": 0.32059,
+   "official": 0.321,
+   "abs_diff": 0.00041
+  },
+  {
+   "assay": "RS15_GEOSE_Tsuboyama_2023_1A32",
+   "n": 1195,
+   "model": "ESM2_650M",
+   "ours": 0.40872,
+   "official": 0.409,
+   "abs_diff": 0.00028
+  },
+  {
+   "assay": "RS15_GEOSE_Tsuboyama_2023_1A32",
+   "n": 1195,
+   "model": "TranceptEVE_L",
+   "ours": 0.32016,
+   "official": 0.32,
+   "abs_diff": 0.00016
+  },
+  {
+   "assay": "TNKS2_HUMAN_Tsuboyama_2023_5JRT",
+   "n": 1479,
+   "model": "Site_Independent",
+   "ours": 0.46374,
+   "official": 0.464,
+   "abs_diff": 0.00026
+  },
+  {
+   "assay": "TNKS2_HUMAN_Tsuboyama_2023_5JRT",
+   "n": 1479,
+   "model": "GEMME",
+   "ours": 0.52766,
+   "official": 0.528,
+   "abs_diff": 0.00034
+  },
+  {
+   "assay": "TNKS2_HUMAN_Tsuboyama_2023_5JRT",
+   "n": 1479,
+   "model": "EVE_single",
+   "ours": 0.50658,
+   "official": 0.507,
+   "abs_diff": 0.00042
+  },
+  {
+   "assay": "TNKS2_HUMAN_Tsuboyama_2023_5JRT",
+   "n": 1479,
+   "model": "ESM2_650M",
+   "ours": 0.52517,
+   "official": 0.525,
+   "abs_diff": 0.00017
+  },
+  {
+   "assay": "TNKS2_HUMAN_Tsuboyama_2023_5JRT",
+   "n": 1479,
+   "model": "TranceptEVE_L",
+   "ours": 0.51828,
+   "official": 0.518,
+   "abs_diff": 0.00028
+  },
+  {
+   "assay": "CALM1_HUMAN_Weile_2017",
+   "n": 1813,
+   "model": "Site_Independent",
+   "ours": 0.17455,
+   "official": 0.175,
+   "abs_diff": 0.00045
+  },
+  {
+   "assay": "CALM1_HUMAN_Weile_2017",
+   "n": 1813,
+   "model": "GEMME",
+   "ours": 0.23887,
+   "official": 0.239,
+   "abs_diff": 0.00013
+  },
+  {
+   "assay": "CALM1_HUMAN_Weile_2017",
+   "n": 1813,
+   "model": "EVE_single",
+   "ours": 0.23799,
+   "official": 0.238,
+   "abs_diff": 1e-05
+  },
+  {
+   "assay": "CALM1_HUMAN_Weile_2017",
+   "n": 1813,
+   "model": "ESM2_650M",
+   "ours": 0.21162,
+   "official": 0.212,
+   "abs_diff": 0.00038
+  },
+  {
+   "assay": "CALM1_HUMAN_Weile_2017",
+   "n": 1813,
+   "model": "TranceptEVE_L",
+   "ours": 0.24591,
+   "official": 0.246,
+   "abs_diff": 9e-05
+  },
+  {
+   "assay": "DNJA1_HUMAN_Tsuboyama_2023_2LO1",
+   "n": 2264,
+   "model": "Site_Independent",
+   "ours": 0.73801,
+   "official": 0.738,
+   "abs_diff": 1e-05
+  },
+  {
+   "assay": "DNJA1_HUMAN_Tsuboyama_2023_2LO1",
+   "n": 2264,
+   "model": "GEMME",
+   "ours": 0.77536,
+   "official": 0.775,
+   "abs_diff": 0.00036
+  },
+  {
+   "assay": "DNJA1_HUMAN_Tsuboyama_2023_2LO1",
+   "n": 2264,
+   "model": "EVE_single",
+   "ours": 0.76718,
+   "official": 0.767,
+   "abs_diff": 0.00018
+  },
+  {
+   "assay": "DNJA1_HUMAN_Tsuboyama_2023_2LO1",
+   "n": 2264,
+   "model": "ESM2_650M",
+   "ours": 0.80294,
+   "official": 0.803,
+   "abs_diff": 6e-05
+  },
+  {
+   "assay": "DNJA1_HUMAN_Tsuboyama_2023_2LO1",
+   "n": 2264,
+   "model": "TranceptEVE_L",
+   "ours": 0.78746,
+   "official": 0.787,
+   "abs_diff": 0.00046
+  },
+  {
+   "assay": "AMFR_HUMAN_Tsuboyama_2023_4G3O",
+   "n": 2972,
+   "model": "Site_Independent",
+   "ours": 0.35795,
+   "official": 0.358,
+   "abs_diff": 5e-05
+  },
+  {
+   "assay": "AMFR_HUMAN_Tsuboyama_2023_4G3O",
+   "n": 2972,
+   "model": "GEMME",
+   "ours": 0.39598,
+   "official": 0.396,
+   "abs_diff": 2e-05
+  },
+  {
+   "assay": "AMFR_HUMAN_Tsuboyama_2023_4G3O",
+   "n": 2972,
+   "model": "EVE_single",
+   "ours": 0.38575,
+   "official": 0.386,
+   "abs_diff": 0.00025
+  },
+  {
+   "assay": "AMFR_HUMAN_Tsuboyama_2023_4G3O",
+   "n": 2972,
+   "model": "ESM2_650M",
+   "ours": 0.26099,
+   "official": 0.261,
+   "abs_diff": 1e-05
+  },
+  {
+   "assay": "AMFR_HUMAN_Tsuboyama_2023_4G3O",
+   "n": 2972,
+   "model": "TranceptEVE_L",
+   "ours": 0.37398,
+   "official": 0.374,
+   "abs_diff": 2e-05
+  },
+  {
+   "assay": "HSP82_YEAST_Mishra_2016",
+   "n": 4323,
+   "model": "Site_Independent",
+   "ours": 0.48662,
+   "official": 0.487,
+   "abs_diff": 0.00038
+  },
+  {
+   "assay": "HSP82_YEAST_Mishra_2016",
+   "n": 4323,
+   "model": "GEMME",
+   "ours": 0.55671,
+   "official": 0.557,
+   "abs_diff": 0.00029
+  },
+  {
+   "assay": "HSP82_YEAST_Mishra_2016",
+   "n": 4323,
+   "model": "EVE_single",
+   "ours": 0.54322,
+   "official": 0.543,
+   "abs_diff": 0.00022
+  },
+  {
+   "assay": "HSP82_YEAST_Mishra_2016",
+   "n": 4323,
+   "model": "ESM2_650M",
+   "ours": 0.4612,
+   "official": 0.461,
+   "abs_diff": 0.0002
+  },
+  {
+   "assay": "HSP82_YEAST_Mishra_2016",
+   "n": 4323,
+   "model": "TranceptEVE_L",
+   "ours": 0.55227,
+   "official": 0.552,
+   "abs_diff": 0.00027
+  },
+  {
+   "assay": "MK01_HUMAN_Brenan_2016",
+   "n": 6809,
+   "model": "Site_Independent",
+   "ours": 0.1758,
+   "official": 0.176,
+   "abs_diff": 0.0002
+  },
+  {
+   "assay": "MK01_HUMAN_Brenan_2016",
+   "n": 6809,
+   "model": "GEMME",
+   "ours": 0.21801,
+   "official": 0.218,
+   "abs_diff": 1e-05
+  },
+  {
+   "assay": "MK01_HUMAN_Brenan_2016",
+   "n": 6809,
+   "model": "EVE_single",
+   "ours": 0.22337,
+   "official": 0.223,
+   "abs_diff": 0.00037
+  },
+  {
+   "assay": "MK01_HUMAN_Brenan_2016",
+   "n": 6809,
+   "model": "ESM2_650M",
+   "ours": 0.17818,
+   "official": 0.178,
+   "abs_diff": 0.00018
+  },
+  {
+   "assay": "MK01_HUMAN_Brenan_2016",
+   "n": 6809,
+   "model": "TranceptEVE_L",
+   "ours": 0.20203,
+   "official": 0.202,
+   "abs_diff": 3e-05
+  },
+  {
+   "assay": "A0A140D2T1_ZIKV_Sourisseau_2019",
+   "n": 9576,
+   "model": "Site_Independent",
+   "ours": 0.383,
+   "official": 0.383,
+   "abs_diff": 0.0
+  },
+  {
+   "assay": "A0A140D2T1_ZIKV_Sourisseau_2019",
+   "n": 9576,
+   "model": "GEMME",
+   "ours": 0.42974,
+   "official": 0.43,
+   "abs_diff": 0.00026
+  },
+  {
+   "assay": "A0A140D2T1_ZIKV_Sourisseau_2019",
+   "n": 9576,
+   "model": "EVE_single",
+   "ours": 0.39435,
+   "official": 0.394,
+   "abs_diff": 0.00035
+  },
+  {
+   "assay": "A0A140D2T1_ZIKV_Sourisseau_2019",
+   "n": 9576,
+   "model": "ESM2_650M",
+   "ours": 0.21314,
+   "official": 0.213,
+   "abs_diff": 0.00014
+  },
+  {
+   "assay": "A0A140D2T1_ZIKV_Sourisseau_2019",
+   "n": 9576,
+   "model": "TranceptEVE_L",
+   "ours": 0.37253,
+   "official": 0.373,
+   "abs_diff": 0.00047
+  }
+ ],
+ "evidence_tier": "numerically_reproduced（Spearman 由本脚本自官方打分+原始标签重算）"
+}
