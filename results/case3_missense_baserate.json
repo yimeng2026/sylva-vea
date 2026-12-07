@@ -1,0 +1,106 @@
+{
+ "counts": {
+  "missense|VUS": 4344508,
+  "nonsense|P_LP": 153661,
+  "missense|P_LP": 145652,
+  "no_protein_hgvs|B_LB": 961407,
+  "no_protein_hgvs|P_LP": 97305,
+  "no_protein_hgvs|VUS": 243062,
+  "other_protein|P_LP": 1689,
+  "missense|B_LB": 293698,
+  "other_protein|B_LB": 1436701,
+  "other_protein|VUS": 43658,
+  "nonsense|VUS": 24154,
+  "nonsense|B_LB": 1274
+ },
+ "pi_missense": 0.3315,
+ "vus_share_missense": 0.9082,
+ "gene_pi_missense": {
+  "n_genes": 1708,
+  "median": 0.2727
+ },
+ "grid": [
+  {
+   "auc": 0.85,
+   "prior": "π_missense 0.332",
+   "ppv": 0.6217
+  },
+  {
+   "auc": 0.85,
+   "prior": "错义基因级中位 0.273",
+   "ppv": 0.5541
+  },
+  {
+   "auc": 0.85,
+   "prior": "诊断先验 0.02",
+   "ppv": 0.0633
+  },
+  {
+   "auc": 0.85,
+   "prior": "诊断先验 0.01",
+   "ppv": 0.0324
+  },
+  {
+   "auc": 0.9,
+   "prior": "π_missense 0.332",
+   "ppv": 0.6897
+  },
+  {
+   "auc": 0.9,
+   "prior": "错义基因级中位 0.273",
+   "ppv": 0.627
+  },
+  {
+   "auc": 0.9,
+   "prior": "诊断先验 0.02",
+   "ppv": 0.0838
+  },
+  {
+   "auc": 0.9,
+   "prior": "诊断先验 0.01",
+   "ppv": 0.0433
+  },
+  {
+   "auc": 0.93,
+   "prior": "π_missense 0.332",
+   "ppv": 0.7401
+  },
+  {
+   "auc": 0.93,
+   "prior": "错义基因级中位 0.273",
+   "ppv": 0.6828
+  },
+  {
+   "auc": 0.93,
+   "prior": "诊断先验 0.02",
+   "ppv": 0.1049
+  },
+  {
+   "auc": 0.93,
+   "prior": "诊断先验 0.01",
+   "ppv": 0.0548
+  },
+  {
+   "auc": 0.95,
+   "prior": "π_missense 0.332",
+   "ppv": 0.7805
+  },
+  {
+   "auc": 0.95,
+   "prior": "错义基因级中位 0.273",
+   "ppv": 0.7289
+  },
+  {
+   "auc": 0.95,
+   "prior": "诊断先验 0.02",
+   "ppv": 0.1277
+  },
+  {
+   "auc": 0.95,
+   "prior": "诊断先验 0.01",
+   "ppv": 0.0675
+  }
+ ],
+ "method": "ClinVar Name 列 HGVS p. 命名正则判定（非 VEP 全注释）",
+ "evidence_tier": "machine_checked"
+}
