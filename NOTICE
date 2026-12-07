@@ -1,0 +1,6 @@
+This audit does NOT redistribute third-party model weights.
+Referenced works (respective licenses):
+- ProteinGym (Notin et al., NeurIPS 2023) + OpenProteinAI/ProteinGym repo
+- ClinVar (NCBI)
+- AlphaMissense (Cheng et al., Science 2023) CC BY-NC-SA (non-commercial research only)
+- SiteRM (NeurIPS 2024), RSALOR (2025), DeePEn (Sci Rep 2026)
