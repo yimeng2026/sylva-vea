@@ -7,6 +7,8 @@
 状态 **Under Suspicion**（每条结论附预设判废标准，可被一手证据翻案）
 证据档 **machine_checked**（官方公开数值 + 我方统计再处理；未重跑模型推理）
 落位：`github.com/yimeng2026/sylva-vea`（代码/结果/论文）＋ `evidence-schema` main（registry + docs/23–25）
+存档：**Zenodo 10.5281/zenodo.24921973**（v1.0, Report, CC BY 4.0, 2026-12-07；引用请用 concept **10.5281/zenodo.24921972**；记录页 https://zenodo.org/records/24921973）
+存档：**Zenodo 10.5281/zenodo.24921973**（v1.0, Report, CC BY 4.0, 2026-12-07；引用请用 concept **10.5281/zenodo.24921972**；记录页 https://zenodo.org/records/24921973）
 
 ---
 
@@ -83,6 +85,10 @@ PPV（AUC=0.93，等错误率工作点）：π=0.332→0.740｜0.273→0.683｜0
 - 全部结论 Under Suspicion，欢迎被一手证据推翻。
 
 ## 6 复现链
+
+> 本报告的不可变存档：Zenodo **10.5281/zenodo.24921973**（concept **10.5281/zenodo.24921972**），含 PDF 与 `VEA_artifacts_v1.0.zip`（脚本+结果+论文）。
+
+> 本报告的不可变存档：Zenodo **10.5281/zenodo.24921973**（concept **10.5281/zenodo.24921972**），含 PDF 与 `VEA_artifacts_v1.0.zip`（脚本+结果+论文）。
 ```bash
 python vea_audit.py --selftest      # 判据台自检（真效应/零效应/单样本）
 python vea_audit.py                 # 97 模型 × 217 队列 + 指标/聚合翻转
