@@ -28,3 +28,16 @@ python clinvar_ppv2.py              # ClinVar 基率 + PPV/NRR 网格 + AUC 退�
 
 ## 合规
 Apache-2.0（本审计代码/文档）。第三方模型/数据库按各自条款署名引用；AlphaMissense 数据为 **CC BY-NC-SA（仅非商业研究）**。不复制权重、不冒充发现。
+
+## 🔗 关联项目（千界花园）
+
+| 项目 | 关系 |
+|---|---|
+| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 母工程 |
+| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 证据格式 |
+
+**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+
+---
+
+**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
